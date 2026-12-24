@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="snowfall" aria-hidden="true">
+        <span class="snowflake" style="--left: 4%; --size: 18px; --duration: 14s; --delay: -5s; --drift: 28px;">&#10052;</span>
+        <span class="snowflake" style="--left: 16%; --size: 13px; --duration: 18s; --delay: -12s; --drift: -18px;">&#10052;</span>
+        <span class="snowflake" style="--left: 29%; --size: 21px; --duration: 16s; --delay: -3s; --drift: 34px;">&#10052;</span>
+        <span class="snowflake" style="--left: 42%; --size: 15px; --duration: 20s; --delay: -15s; --drift: -24px;">&#10052;</span>
+        <span class="snowflake" style="--left: 55%; --size: 19px; --duration: 13s; --delay: -8s; --drift: 20px;">&#10052;</span>
+        <span class="snowflake" style="--left: 68%; --size: 14px; --duration: 17s; --delay: -11s; --drift: -30px;">&#10052;</span>
+        <span class="snowflake" style="--left: 81%; --size: 22px; --duration: 19s; --delay: -6s; --drift: 26px;">&#10052;</span>
+        <span class="snowflake" style="--left: 94%; --size: 16px; --duration: 15s; --delay: -9s; --drift: -20px;">&#10052;</span>
+    </div>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-mug-hot logo-icon"></i>
+                <div class="logo-text">Brew<span>Haven</span></div>
+                
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-buttons">
+                <button id="cart-toggle" type="button" class="btn btn-secondary cart-toggle" aria-haspopup="dialog" aria-controls="cart-dialog">
+                    <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                    Cart (<span id="cart-count" aria-live="polite">0</span>)
+                </button>
+            </div>
+        </div>
+        <div class="promo-announcement">
+            <p>Holiday offer: <strong>10% off</strong> your first order with code <strong>BREW10</strong> through January 31, 2027.</p>
+            <a href="#products">Shop blends</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-subtitle">
+                    <i class="fa-solid fa-seedling"></i>
+                    Ethically sourced Beans
+                </div>
+                <h1 class="hero-title">Artisan Coffee<br><span>Crafted with Passion</span></h1>
+                <p class="hero-text">Discover single origin coffees roasted to perfection in small batches for exceptional flavor. Experience the journey from bean to cup with our master roasters.</p>
+                <div class="hero-buttons">
+                    <a href="#products" class="btn btn-primary">Explore Our Blends</a>
+                    <a href="#contact" class="btn btn-secondary">Visit our cafe</a>
+                </div>
+            </div>
+            <img src="1.jpg" alt="" width="370px">
+        </div>
+    </section>
+        
+    <section class="products" id="products">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-subtitle">Our Selection</div>
+                <h2 class="section-title">Signature Coffee Blends</h2>
+                <p class="section-desc">Each batch is carefully roasted to highlight the unique characteristics of the beans.</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="2.jpg" alt="Ethiopian Yirgacheffe">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-tag">Best seller</div>
+                        <h3 class="product-title">Ethiopian Yirgacheffe</h3>
+                        <p class="product-desc">Floral notes with bright citrus acidity and a tea-like body. Light roast</p>
+                        <div class="product-footer">
+                            <div class="product-price">$18.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+
+                            </div>
+                        </div> 
+                        <button type="button" class="btn btn-primary product-order add-to-cart" data-product-id="ethiopian-yirgacheffe" data-product-name="Ethiopian Yirgacheffe" data-price="18.99">Add to cart</button>
+                    </div>
+                </div>
+            <div class="product-card">
+                    <div class="product-img">
+                        <img src="3.jpg" alt="Columbian Supremo">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Columbian Supremo</h3>
+                        <p class="product-desc">Rich caramel sweetness with nutty undertones and balanced acidity. Medium roast</p>
+                        <div class="product-footer">
+                            <div class="product-price">$16.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+
+                            </div>
+                        </div> 
+                        <button type="button" class="btn btn-primary product-order add-to-cart" data-product-id="columbian-supremo" data-product-name="Columbian Supremo" data-price="16.99">Add to cart</button>
+                    </div>
+            </div>
+
+            <div class="product-card">
+                    <div class="product-img">
+                        <img src="4.jpg" alt="Dark Roast Espresso">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-tag">New</div>
+                        <h3 class="product-title">Dark Roast Espresso</h3>
+                        <p class="product-desc">Bold and intense with dark chocolate notes and a creamy mouthfeel. Dark roast</p>
+                        <div class="product-footer">
+                            <div class="product-price">$17.99</div>
+                            <div class="rating">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half"></i>
+
+                            </div>
+                        </div> 
+                        <button type="button" class="btn btn-primary product-order add-to-cart" data-product-id="dark-roast-espresso" data-product-name="Dark Roast Espresso" data-price="17.99">Add to cart</button>
+                    </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <dialog class="cart-dialog" id="cart-dialog" aria-labelledby="cart-title">
+        <div class="cart-dialog-header">
+            <h2 id="cart-title">Your cart</h2>
+            <button class="cart-close" type="button" aria-label="Close cart">&times;</button>
+        </div>
+        <p class="cart-empty" id="cart-empty">Your cart is empty.</p>
+        <ul class="cart-items" id="cart-items" aria-label="Items in your cart" hidden></ul>
+        <div class="cart-summary">
+            <p>Subtotal <strong id="cart-subtotal">$0.00</strong></p>
+            <p class="cart-promo-note">First order? Include code <strong>BREW10</strong>. BrewHaven will confirm eligibility.</p>
+        </div>
+        <div class="cart-actions">
+            <button class="btn btn-secondary" id="cart-clear" type="button" disabled>Clear cart</button>
+            <a class="btn btn-primary cart-email-order" id="cart-email-order" href="#" aria-disabled="true" tabindex="-1">Email your order</a>
+        </div>
+        <p class="cart-order-note">This sends an order request by email; payment is arranged separately.</p>
+    </dialog>
+
+    <footer class="site-footer" id="contact">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-mug-hot logo-icon"></i>
+                    <span class="logo-text">Brew<span>Haven</span></span>
+                </a>
+                <p class="footer-note">Small-batch coffee, crafted with passion.</p>
+            </div>
+            <section class="footer-contact" aria-labelledby="footer-contact-title">
+                <h2 id="footer-contact-title">Contact Us</h2>
+                <address>
+                    <p>727 NW 702 Ave, Miami</p>
+                    <p><a href="tel:+13055550147">(305) 555-0147</a></p>
+                    <p><a href="mailto:bhavencoffee@gmail.com">bhavencoffee@gmail.com</a></p>
+                    <p>Monday-Saturday: 7:00 AM-5:00 PM</p>
+                </address>
+            </section>
+            <div class="footer-social">
+                <ul class="social-links">
+                    <li>
+                        <a href="#" aria-label="Instagram profile placeholder">
+                            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="Facebook profile placeholder">
+                            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" aria-label="TikTok profile placeholder">
+                            <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 BrewHaven Coffee. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
