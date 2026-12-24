@@ -17,4 +17,4 @@ Landing page for a small-batch coffee shop in Miami.
 - `1.jpg`–`4.jpg` — hero and product photos
 
 ## Run locally
-Open `index.html` in a browser or use a local server (like Live Server) so relative image and script paths resolve cleanly[cite: 1, 2, 3].
+Open `index.html` in a browser or use a local server (like Live Server) so relative image and script paths resolve cleanly.
